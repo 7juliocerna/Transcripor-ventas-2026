@@ -1,0 +1,8 @@
+{
+  "name": "Remix Transcriptor de Listas de Ventas Respaldo",
+  "description": "Sube una foto de una lista de ventas escrita a mano y la aplicación la transcribirá a una tabla de datos estructurada usando la IA de Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
